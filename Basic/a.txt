@@ -1,0 +1,129 @@
+let a = 10;        // can reassign
+a = 20;
+
+const b = 30;      // cannot reassign
+// b = 40; ❌ error
+
+var c = 50;
+
+let num = 10;              // Number
+let str = "hello";         // String
+let bool = true;           // Boolean
+let arr = [1,2,3];         // Array
+let obj = { name: "Ronny"};// Object
+let nothing = null;        
+let undef;                 // undefined
+
+typeof num   // "number"
+typeof str   // "string"
+
+function add(a, b) {
+    return a + b;
+}
+
+Arrow Function (VERY IMPORTANT)
+const add = (a, b) => {
+    return a + b;
+};
+
+Short form:
+const add = (a, b) => a + b;
+
+if (x > 10) {
+    console.log("Big");
+} else {
+    console.log("Small");
+}
+
+let result = x > 10 ? "Big" : "Small";
+
+for (let i = 0; i < 5; i++) {
+    console.log(i);
+}
+
+let arr = [1,2,3];
+
+for (let num of arr) {
+    console.log(num);
+}
+
+let obj = {a:1, b:2};
+
+for (let key in obj) {
+    console.log(key, obj[key]);
+}
+
+let arr = [1,2,3];
+
+arr.push(4);     // add at end
+arr.pop();       // remove from end
+arr.shift();     // remove from front
+arr.unshift(0);  // add at front
+
+map()
+let nums = [1,2,3];
+let doubled = nums.map(x => x * 2);
+// [2,4,6]
+
+filter()
+let even = nums.filter(x => x % 2 === 0);
+
+reduce()
+let sum = nums.reduce((acc, curr) => acc + curr, 0);
+
+let str = "hello";
+
+str.length
+str.toUpperCase()
+str.includes("ell")
+str.split("")
+
+let arr = [1,2,3];
+let [a,b] = arr;
+
+let obj = {name: "Ronny", age: 25};
+let {name, age} = obj;
+
+let arr1 = [1,2];
+let arr2 = [...arr1, 3,4];
+
+let obj1 = {a:1};
+let obj2 = {...obj1, b:2};
+
+let arr = [10, 2, 5];
+arr.sort();
+
+arr.sort((a, b) => a - b);   // ascending
+
+let users = [
+  {name: "A", age: 30},
+  {name: "B", age: 20}
+];
+
+users.sort((a, b) => a.age - b.age);
+
+Map vs Object
+Object:
+let obj = {};
+obj["a"] = 1;
+
+✔ Keys are strings (or converted to strings)
+✔ Faster for simple hash usage
+✔ Most common in interviews
+
+Map:
+let map = new Map();
+map.set("a", 1);
+map.get("a");
+
+ Keys can be ANY type
+✔ Maintains insertion order
+✔ Better when keys are not strings
+
+let set = new Set();
+set.add(1);
+set.add(1);
+console.log(set);
+
+let arr = [1,2,2,3];
+let unique = [...new Set(arr)];
